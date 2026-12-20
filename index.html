@@ -380,6 +380,10 @@ if(p.c.length)requestAnimationFrame(()=>requestAnimationFrame(()=>ch.classList.a
 <script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
 <script>(()=>{const w=document.querySelector('.th-wa'),f=document.querySelector('.th-footer');if(!w)return;let nearFoot=false;const upd=()=>w.classList.toggle('show',scrollY>480&&!nearFoot);if(f&&'IntersectionObserver' in window)new IntersectionObserver(e=>{nearFoot=e[0].isIntersecting;upd()}).observe(f);addEventListener('scroll',upd,{passive:true});upd()})();</script>
 <script src="th-motion.js" defer></script>
-<style id="hl-fix">html body h1 .hl:not(#a):not(#b){display:inline;padding:0 .1em;margin:0;letter-spacing:0;background:linear-gradient(transparent 55%,#FFD040 50%,#FFD040 92%,transparent 92%)!important}html body .mc-ph img:not(#a):not(#b){aspect-ratio:900/1600!important;object-fit:cover!important;object-position:50% 0!important;height:auto!important}</style>
+<style id="match-the">html body .hero h1:not(#a){font-size:clamp(38px,10.4vw,42px)!important;line-height:1.1!important}
+html body header .brand img:not(#a),html body .brand img:not(#a){height:52px!important;width:auto!important}
+html body h2:not(#a){font-size:28px!important;font-weight:500!important;letter-spacing:-.01em!important}
+html body #results li>b:not(#a),html body li>b:not(#a){font-family:"TH Serif",Georgia,serif!important;font-weight:500!important;font-size:19.2px!important;letter-spacing:-.01em!important}
+html body h1 .hl:not(#a){background-image:linear-gradient(100deg,color-mix(in srgb,#FFD040 88%,transparent),color-mix(in srgb,#FF9C4C 74%,transparent))!important;background-size:100% 100%!important;padding:0 .08em!important;margin:0!important;display:inline!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}</style>
 </body>
 </html>
