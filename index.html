@@ -270,7 +270,6 @@ html body .hero h1{font-size:clamp(34px,9vw,40px)!important}
 .th-family a.a1{background:#FFD040}.th-family a.a2{background:#3ECECE}
 .mc-ph img{aspect-ratio:900/1080!important;height:auto!important;width:100%!important;object-position:50% 20%!important}
 .mc-ph{max-width:420px!important;aspect-ratio:auto!important;height:auto!important}
-h1,h2,h3,h1 *,h2 *,h3 *{font-family:"Inter Tight","Inter",system-ui,sans-serif!important;font-style:normal!important}
 </style>
 </head>
 <body>
@@ -362,7 +361,6 @@ if(p.c.length)requestAnimationFrame(()=>requestAnimationFrame(()=>ch.classList.a
 <script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
 <script>(()=>{const w=document.querySelector('.th-wa'),f=document.querySelector('.th-footer');if(!w)return;let nearFoot=false;const upd=()=>w.classList.toggle('show',scrollY>480&&!nearFoot);if(f&&'IntersectionObserver' in window)new IntersectionObserver(e=>{nearFoot=e[0].isIntersecting;upd()}).observe(f);addEventListener('scroll',upd,{passive:true});upd()})();</script>
 <script src="https://thinking-hack-education.vercel.app/th-motion.js" defer></script>
-<style id="font-fix">html body *:not(svg *):not(#a):not(#b):not(#c){font-family:"Inter",system-ui,sans-serif!important}html body :is(h1,h2,h3,h4,h1 *,h2 *,h3 *,h4 *,.card b,li>b,summary):not(#a):not(#b):not(#c):not(#d){font-family:"Inter Tight","Inter",system-ui,sans-serif!important;font-style:normal!important}</style>
-<style id="hl-fix">html body h1 .hl:not(#a):not(#b){display:inline;padding:0 .1em;margin:0;letter-spacing:0;background:linear-gradient(transparent 55%,#FFD040 50%,#FFD040 92%,transparent 92%)!important}html body h1 em:not(#a){font-style:normal!important}html body .mc-ph img:not(#a):not(#b){aspect-ratio:900/1600!important;object-fit:cover!important;object-position:50% 0!important;height:auto!important}</style>
+<style id="hl-fix">html body h1 .hl:not(#a):not(#b){display:inline;padding:0 .1em;margin:0;letter-spacing:0;background:linear-gradient(transparent 55%,#FFD040 50%,#FFD040 92%,transparent 92%)!important}html body .mc-ph img:not(#a):not(#b){aspect-ratio:900/1600!important;object-fit:cover!important;object-position:50% 0!important;height:auto!important}</style>
 </body>
 </html>
