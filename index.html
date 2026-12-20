@@ -362,5 +362,6 @@ if(p.c.length)requestAnimationFrame(()=>requestAnimationFrame(()=>ch.classList.a
 <script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
 <script>(()=>{const w=document.querySelector('.th-wa'),f=document.querySelector('.th-footer');if(!w)return;let nearFoot=false;const upd=()=>w.classList.toggle('show',scrollY>480&&!nearFoot);if(f&&'IntersectionObserver' in window)new IntersectionObserver(e=>{nearFoot=e[0].isIntersecting;upd()}).observe(f);addEventListener('scroll',upd,{passive:true});upd()})();</script>
 <script src="https://thinking-hack-education.vercel.app/th-motion.js" defer></script>
+<style id="font-fix">html body :is(h1,h2,h3,h4,h1 *,h2 *,h3 *,h4 *):not(#a):not(#b):not(#c):not(#d){font-family:"Inter Tight","Inter",system-ui,sans-serif!important;font-style:normal!important}html body :is(p,li,a,span,button,td,th,label,small):not(h1 *,h2 *,h3 *,h4 *):not(#a):not(#b):not(#c){font-family:"Inter",system-ui,sans-serif!important}</style>
 </body>
 </html>
